@@ -1,0 +1,22 @@
+2025/12/14 12:14:09 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 12:54:53 [error] 29#29: *7 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:55:53 [error] 29#29: *7 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:55:57 [error] 29#29: *7 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:56:17 [error] 29#29: *7 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:56:33 [error] 29#29: *7 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:56:36 [error] 29#29: *7 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:57:13 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 12:57:24 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 12:57:36 [error] 22#22: *1 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 12:57:39 [error] 22#22: *1 directory index of "/var/www/" is forbidden, client: 172.29.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 13:23:09 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:23:17 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:23:25 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:23:33 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:23:41 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:23:50 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:23:59 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:24:12 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:24:32 [emerg] 1#1: host not found in upstream "php-fpm" in /etc/nginx/conf.d/app.conf:18
+2025/12/14 13:26:28 [error] 23#23: *1 directory index of "/var/www/html/" is forbidden, client: 172.30.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2025/12/14 13:26:30 [error] 23#23: *1 directory index of "/var/www/html/" is forbidden, client: 172.30.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
